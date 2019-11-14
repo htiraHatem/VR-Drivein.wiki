@@ -1,4 +1,19 @@
 # Aufgabe 1
 
-test
-[checkbox:unchecked]
+- [ ] 360° curved image als Außenwand
+- [ ] 360° curved image gibt globales Thema an (z.B. Bamberg)
+- [ ] globales Thema von 360° image kann ein eigenes Bild sein oder zusammengesetzt sein aus den vier Unterhemen der Räume
+- [ ] curved-image in 4 Räume teilen (90° pro Raum)
+- [ ] jeder Raum hat ein eigenes Unterthema (z.B. Raum 1: Brauereien in Bamberg, Raum 2: Gebäude der Uni usw)
+- [ ] im Zentrum von jedem Raum steht ein Video-Sphere auf einem Podest
+- [ ] Nutzer wird in Video-Sphere hineingesogen bei Interaktion mit Video-Sphere -> Animation
+- [ ] Nachdem Nutzer in die andere Welt eingesogen wurde: mit Exit-Funktion wieder zurück in den Raum
+- [ ] Zentrales Spotlight folgt Nutzer durch Räume
+- [ ] Einzelne Räume können nur durch Türen der anliegenden Räume betreten werden
+- [ ] In jedem Raum soll es noch ein Element geben, dass Informationen zum Thema zeigt (z.B. Tafel, Portrait oder so)
+- [ ] Aus der jeweiligen „Welt“ (Raum) heraus soll ein Link über Facebook geteilt werden können
+
+- [ ] An den Wänden gibt es Türen, durch die der Nutzer gehen kann
+- [ ] Tür soll animiert sein, so dass man mit Animation in den nächsten Raum gelangt oder in den nächsten Raum sieht
+- [ ] Ohne Browsernavigation (Back buttons, forward buttons) hin und her bewegen
+- [ ] Physics-System nutzen, damit man nicht durch Wände gehen kann
