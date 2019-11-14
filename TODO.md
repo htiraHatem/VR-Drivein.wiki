@@ -1,6 +1,6 @@
 # Aufgabe 1
 
-- [ ] 360° curved image als Außenwand
+- [x] 360° curved image als Außenwand
 - [ ] 360° curved image gibt globales Thema an (z.B. Bamberg)
 - [ ] globales Thema von 360° image kann ein eigenes Bild sein oder zusammengesetzt sein aus den vier Unterhemen der Räume
 - [ ] curved-image in 4 Räume teilen (90° pro Raum)
