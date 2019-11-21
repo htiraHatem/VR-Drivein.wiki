@@ -15,6 +15,6 @@
 - [ ] Aus der jeweiligen „Welt“ (Raum) heraus soll ein Link über Facebook geteilt werden können
 
 - [ ] An den Wänden gibt es Türen, durch die der Nutzer gehen kann
-- [ ] Tür soll animiert sein, so dass man mit Animation in den nächsten Raum gelangt oder in den nächsten Raum sieht
+- [x] Tür soll animiert sein, so dass man mit Animation in den nächsten Raum gelangt oder in den nächsten Raum sieht
 - [ ] Ohne Browsernavigation (Back buttons, forward buttons) hin und her bewegen
 
