@@ -8,7 +8,7 @@
 - [x] im Zentrum von jedem Raum steht ein Video-Sphere auf einem Podest
 - [ ] Nutzer wird in Video-Sphere hineingesogen bei Interaktion mit Video-Sphere -> Animation
 - [ ] Nachdem Nutzer in die andere Welt eingesogen wurde: mit Exit-Funktion wieder zurück in den Raum
-- [ ] Zentrales Spotlight folgt Nutzer durch Räume h
+- [x] Zentrales Spotlight folgt Nutzer durch Räume h
 - [ ] Einzelne Räume können nur durch Türen der anliegenden Räume betreten werden -> Physics-System und Bounding Box oder Wall Collider h
 - [ ] Physics-System nutzen, damit man nicht durch Wände gehen kann
 - [ ] In jedem Raum soll es noch ein Element geben, dass Informationen zum Thema zeigt (z.B. Tafel, Portrait oder so)
