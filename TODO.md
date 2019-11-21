@@ -11,7 +11,7 @@
 - [x] Zentrales Spotlight folgt Nutzer durch Räume h
 - [ ] Einzelne Räume können nur durch Türen der anliegenden Räume betreten werden -> Physics-System und Bounding Box oder Wall Collider h
 - [ ] Physics-System nutzen, damit man nicht durch Wände gehen kann
-- [ ] In jedem Raum soll es noch ein Element geben, dass Informationen zum Thema zeigt (z.B. Tafel, Portrait oder so)
+- [x] In jedem Raum soll es noch ein Element geben, dass Informationen zum Thema zeigt (z.B. Tafel, Portrait oder so)
 - [ ] Aus der jeweiligen „Welt“ (Raum) heraus soll ein Link über Facebook geteilt werden können
 
 - [ ] An den Wänden gibt es Türen, durch die der Nutzer gehen kann
