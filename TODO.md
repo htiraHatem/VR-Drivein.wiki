@@ -9,12 +9,12 @@
 - [ ] Nutzer wird in Video-Sphere hineingesogen bei Interaktion mit Video-Sphere -> Animation
 - [ ] Nachdem Nutzer in die andere Welt eingesogen wurde: mit Exit-Funktion wieder zurück in den Raum
 - [x] Zentrales Spotlight folgt Nutzer durch Räume h
-- [ ] Einzelne Räume können nur durch Türen der anliegenden Räume betreten werden -> Physics-System und Bounding Box oder Wall Collider h
+- [x] Einzelne Räume können nur durch Türen der anliegenden Räume betreten werden -> Physics-System und Bounding Box oder Wall Collider h
 - [ ] Physics-System nutzen, damit man nicht durch Wände gehen kann
 - [x] In jedem Raum soll es noch ein Element geben, dass Informationen zum Thema zeigt (z.B. Tafel, Portrait oder so)
 - [ ] Aus der jeweiligen „Welt“ (Raum) heraus soll ein Link über Facebook geteilt werden können
 
-- [ ] An den Wänden gibt es Türen, durch die der Nutzer gehen kann
+- [x] An den Wänden gibt es Türen, durch die der Nutzer gehen kann
 - [x] Tür soll animiert sein, so dass man mit Animation in den nächsten Raum gelangt oder in den nächsten Raum sieht
 - [ ] Ohne Browsernavigation (Back buttons, forward buttons) hin und her bewegen
 
